@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+:root {
+  --nunito: "Nunito", sans-serif;
+}
+
+/* global reset styles start */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff2de;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 1300px;
+  margin: 0 auto;
+}
+
+/* global reset styles end */
+
+.header_container,
+.nav_list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header_container {
+  padding: 50px 0;
+}
+
+.nav_list {
+  gap: 45px;
+}
+
+.nav_link {
+  font-family: var(--nunito);
+  font-weight: 500;
+  font-size: 20px;
+  color: #3a3a3a;
+  padding-bottom: 5px;
+  border-bottom: 2px solid transparent;
+  transition:
+    border-bottom 0.3s,
+    color 0.3s;
+}
+
+.nav_link:hover {
+  border-bottom: 2px solid #f03329;
+  color: #f03329;
+}
+
+.header_button {
+  padding: 12px 43px;
+  border: 2px solid #f03329;
+  border-radius: 30px;
+  font-family: var(--nunito);
+  font-size: 20px;
+  font-weight: 800;
+  color: #f03329;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+.header_button:hover {
+  background-color: #f03329;
+  color: white;
+}
